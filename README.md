@@ -42,7 +42,7 @@ There are no npm dependencies, so you don't need to run `npm install`.
 1. Clone the repository:
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/by-raj/BasketBhav.git
    cd BasketBhav
    ```
 
