@@ -46,7 +46,11 @@ There are no npm dependencies, so you don't need to run `npm install`.
    cd BasketBhav
    ```
 
-2. Create a `.env` file in the project root:
+2. Copy the example env file and add your API key:
+
+   ```bash
+   cp .env.example .env
+   ```
 
    ```env
    QCAPI_KEY=your_quickcommerceapi_key
