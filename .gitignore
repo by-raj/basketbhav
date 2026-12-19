@@ -1,0 +1,4 @@
+node_modules
+.env
+AGENTS.md
+.claude/settings.local.json
